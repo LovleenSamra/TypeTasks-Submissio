@@ -157,3 +157,17 @@ li.task {
     flex-basis: 100%;
   }
 }
+
+/* Accessible controls and task management additions */
+.toolbar { display: flex; gap: 10px; margin: 14px 0; }
+.toolbar input { flex: 1; min-width: 0; }
+#stats { color: #667085; font-size: .9rem; margin: 16px 0 8px; }
+#feedback { color: #b42318; margin: 8px 0; }
+#empty[hidden], #feedback[hidden] { display: none; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+button:focus-visible, input:focus-visible { outline: 3px solid #7c9cff; outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 480px) {
+  .toolbar { flex-direction: column; }
+  .toolbar button { width: 100%; }
+}
